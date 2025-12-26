@@ -1,0 +1,72 @@
+/* Base reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* App background */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0f172a; /* dark slate */
+  font-family: "Poppins", monospace;
+  color: #e5e7eb;
+}
+
+/* Counter container */
+div {
+  background: #020617;
+  border: 1px solid #1e293b;
+  padding: 32px 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 0 1px rgba(148, 163, 184, 0.15),
+              0 20px 40px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+/* Title */
+h1 {
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 24px;
+  color: #e5e7eb;
+}
+
+/* Buttons */
+button {
+  background: transparent;
+  border: 1px solid #334155;
+  color: #e5e7eb;
+  padding: 10px 18px;
+  margin: 6px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Hover & focus */
+button:hover {
+  background: #1e293b;
+  border-color: #38bdf8;
+  color: #38bdf8;
+}
+
+button:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.4);
+}
+
+/* Reset button emphasis */
+button:last-child {
+  border-color: #ef4444;
+  color: #ef4444;
+}
+
+button:last-child:hover {
+  background: rgba(239, 68, 68, 0.1);
+}
